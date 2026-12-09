@@ -1,0 +1,21 @@
+div{
+    height: 200px;
+    width: 200px;
+    background-image: url('https://i.pinimg.com/736x/cd/9a/d5/cd9ad535b8feafed91086be331950e44.jpg');
+    background-size: 75px 75px;
+}
+#a{
+    border: 2px solid blue;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+#b{
+    border: 2px solid pink;
+    background-position: left bottom;
+    background-repeat: repeat-x;
+}
+#c{
+    border: 2px solid greenyellow;
+    background-position: right top;
+    background-repeat: repeat-y;
+}
