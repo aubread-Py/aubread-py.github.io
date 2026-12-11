@@ -1,6 +1,11 @@
-#t1{
+#t2{
     border: 1px solid lightblue;
     width: 50%;
-    text-align: center;
+    margin: auto;
     padding: 10px;
+}
+#t2, #td td{
+    border: 1px solid lightblue inset;
+    box-sizing: border-box;
+    width: 33%;
 }
